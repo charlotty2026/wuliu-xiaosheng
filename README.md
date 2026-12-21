@@ -63,7 +63,7 @@ wuliu-xiaosheng/
       ├─ SKILL.md                  ← 主入口（双轨路由 + 铁律）
       ├─ references/
       │  ├─ book-distillation.md         ← 知识轨：蒸书（五卡、开架门槛、双路审计）
-      │  ├─ biography-distillation.md    ← 知识轨：蒸人物（决策卡 / 行动卡 / 作者写法卡 / 反成功学）
+      │  ├─ biography-distillation.md    ← 知识轨：蒸人——蒸书里的人（传记人物/小说角色：决策卡 / 行动卡 / 作者写法卡 / 反成功学）
       │  ├─ writer-style-distillation.md ← 手法轨：技法卡 + 句子连接卡 + 文风配方 + 七闸
       │  ├─ corpus-collection.md         ← 语料怎么采
       │  └─ merging.md                   ← 同主题第 2 本起：合并 · 冲突 · 再蒸馏

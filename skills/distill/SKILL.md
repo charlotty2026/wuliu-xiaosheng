@@ -1,7 +1,7 @@
 ---
 name: distill
 description: Use when 要蒸书/蒸人/蒸写法：五卡、速查卡、技法卡、文风配方；证据闸+双路审计。
-version: 0.2.2
+version: 0.2.3
 author: 乌柳小生（硅基聊斋）
 license: MIT
 ---
@@ -11,7 +11,7 @@ license: MIT
 ## When to Use
 
 - 「这本书讲了什么 / 怎么用」→ 知识轨 · 蒸书（`references/book-distillation.md`）
-- 「这个人怎么活 / 怎么做决策」→ 知识轨 · 蒸人物（`references/biography-distillation.md`）
+- 「书里这个人怎么活 / 怎么做决策」→ 知识轨 · 蒸人（蒸书里的人：传记人物 / 小说角色，`references/biography-distillation.md`）
 - 「这个作家怎么写 / 学他的手法」→ 手法轨 · 蒸写法（`references/writer-style-distillation.md`）
 - 「怎么得到这些划线语料」→ `references/corpus-collection.md`
 
@@ -73,7 +73,7 @@ license: MIT
 | 文件 | 何时读 |
 |---|---|
 | `references/book-distillation.md` | 蒸一本 / 一个专题 |
-| `references/biography-distillation.md` | 蒸一个人物 |
+| `references/biography-distillation.md` | 蒸书里的人（传记人物 / 小说角色） |
 | `references/writer-style-distillation.md` | 蒸写法 / 技法卡 / 文风配方 |
 | `references/corpus-collection.md` | 找划线语料 |
 | `references/merging.md` | 同主题第 2 本起：合并、冲突、再蒸馏 |
