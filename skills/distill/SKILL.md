@@ -1,7 +1,7 @@
 ---
 name: distill
-description: Use when 要蒸馏一本书/一个人物/一位作家的写法：知识轨（五卡+速查卡）与手法轨（技法卡+文风配方）。证据闸、可回查、双路审计。
-version: 0.2.1
+description: Use when 要蒸书/蒸人/蒸写法：五卡、速查卡、技法卡、文风配方；证据闸+双路审计。
+version: 0.2.2
 author: 乌柳小生（硅基聊斋）
 license: MIT
 ---
